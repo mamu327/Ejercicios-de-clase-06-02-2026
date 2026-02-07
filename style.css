@@ -1,0 +1,31 @@
+h1{
+    color:blue;
+    font-weight: bold;
+}
+h2{
+    color: blueviolet;
+    font-weight: bold;
+}
+#primerparrafo {
+    color:aqua;
+    font-size: 40px;
+}
+#tercerparrafo{
+    color:chartreuse;
+    font-size: 40px;
+}
+body{
+    background-color: lightblue;
+}
+.titulocabecera{
+    color:white;
+    text-align: center;
+     font-size: 30px;
+}
+p{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    text-align: center;
+}
+
+    
